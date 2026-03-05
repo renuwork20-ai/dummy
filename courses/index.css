@@ -1,0 +1,66 @@
+body {
+  padding: 0;
+  margin: 0;
+}
+
+.courses {
+  /* background-color: aliceblue; */
+  /* padding-right: ; */
+  padding: 0 50px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  /* flex-wrap: wrap; */
+}
+
+.leftsection {
+  width: 50%;
+}
+.rightsection {
+  width: 50%;
+}
+.leftsection p {
+  width: 50%;
+  color: lightgray;
+}
+
+.rightsection .cards {
+  height: 40px;
+  margin: 10px;
+  padding: 30px;
+  cursor: pointer;
+  border-radius: 30px;
+}
+
+.rightsection .cards:hover {
+  box-shadow: 1px 4px 100px 10px rgba(0, 0, 0, 0.1);
+  transform: scale(1.03);
+}
+
+@media (max-width: 800px) {
+  .courses {
+    flex-direction: column;
+  }
+  .leftsection {
+    width: 100%;
+  }
+  .rightsection {
+    width: 100%;
+  }
+}
+
+@media (max-width: 600px) {
+  .rightsection {
+    display: none;
+  }
+}
+
+.gridBox {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+}
+.card {
+  border: 1px solid red;
+  height: 100px;
+  width: 100px;
+}

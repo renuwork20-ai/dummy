@@ -1,0 +1,51 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  background-color: lightblue;
+  align-items: center;
+}
+
+.logo img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+
+.navlinks {
+  padding: 10px;
+}
+
+.navlinks a {
+  text-decoration: none;
+  margin: 3px;
+}
+
+.navlinks a:hover {
+  color: red;
+}
+
+.navlinks a:active {
+  color: brown;
+}
+
+.about {
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.profile-img img {
+  height: 100px;
+  width: 100px;
+}
+
+.content {
+  width: 100%;
+  /* width: 1000px; */
+}
+@media (max-width: 400px) {
+  .about {
+    flex-direction: column;
+  }
+}
+
+/* absolute units:  px, cm, in(non responsive) and relative units: % */
